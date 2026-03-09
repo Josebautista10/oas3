@@ -46,8 +46,8 @@ export default function Contact() {
 
         <div className="mt-12 text-center text-gray-700">
           <p>Or reach us at:</p>
-          <p>Phone: <a href="tel:+1234567890" className="text-oas3-blue hover:underline">+1 234-567-890</a></p>
-          <p>Email: <a href="mailto:info@oas3.com" className="text-oas3-blue hover:underline">info@oas3.com</a></p>
+          <p>Phone: <a href="tel:+14033077466" className="text-oas3-blue hover:underline">+1 403-307-7466</a></p>
+          <p>Email: <a href="mailto:oas3services@gmail.com" className="text-oas3-blue hover:underline">oas3services@gmail.com</a></p>
         </div>
       </main>
       <Footer />

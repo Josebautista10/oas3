@@ -7,7 +7,7 @@ export default function Navbar() {
         <Link href="/" className="text-oas3-blue font-bold text-xl">
           OAS3
         </Link>
-        <div className="flex gap-4">
+        <div className="flex gap-4 items-center">
           <Link href="/services" className="text-gray-700 hover:text-oas3-blue">
             Services
           </Link>
